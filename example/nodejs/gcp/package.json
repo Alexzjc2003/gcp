@@ -1,0 +1,9 @@
+{
+  "name": "gcp",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": "./index.js",
+  "dependencies": {
+    "ws": "^8.19.0"
+  }
+}

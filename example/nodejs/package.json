@@ -1,0 +1,16 @@
+{
+  "name": "gcp-example",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "scripts": {
+    "server": "node server.js",
+    "client": "node client.js"
+  },
+  "dependencies": {
+    "gcp": "file:gcp",
+    "inspirational-quotes": "^2.0.1"
+  }
+}
