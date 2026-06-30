@@ -2,7 +2,7 @@
 
 ## Definition
 
-**G**ame **C**ommunication **P**rotocal, or GCP, is an application protocol for c-s architecture. The main goal for this protocol is to define a series of game actions, or more precisely, a series of messages for actions that inevitably involving c-s communications.
+**G**ame **C**ommunication **P**rotocol, or GCP, is an application protocol for c-s architecture. The main goal for this protocol is to define a series of game actions, or more precisely, a series of messages for actions that inevitably involving c-s communications.
 A typical use case could be the implementation for a board game. Board games usually involves thousands of user interactions. (Actually, games should just be made up of the interactions of players.) In such cases, gcp helps define a format for committing the user's game action as a message.
 
 ```
@@ -50,7 +50,7 @@ SENDER :=
     @ player_name |
 ```
 
-Each player in GCP should be given a uuid, marked as player_id. There are 2 ways in GCP to distiguish a player, one by player_id mentioned above, the other by player_name. Note that it is the server's duty to check for the rule for a player_name is unique/exists, but GCP forces player_id to be uuid.
+Each player in GCP should be given a uuid, marked as player_id. There are 2 ways in GCP to distiguish a player, one by player_id mentioned above, the other by player_name. Note that it is the server's duty to check for the rule for a player_name being unique/existing, but GCP forces player_id to be uuid.
 
 ### Command
 
@@ -93,4 +93,4 @@ It's recommended to put the payload in the message section rather than in args.
 
 ### Communication & Implementation
 
-Though c-s architecture GCP was designed for, GCP does not force the actual way or impletation. Inside the repo is a websocket-based implementation of `nodejs`, taking a really interesting design, that weakens the difference between server and client. 
+Though c-s architecture GCP was designed for, GCP does not force the actual way or implementation. Inside the repo is a websocket-based implementation of `nodejs`, taking a really interesting design, that weakens the difference between server and client. 
